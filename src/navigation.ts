@@ -15,32 +15,20 @@ export const headerData = {
       href: getPermalink('/contact'),
     },
     {
-      text: 'Blog',
+      text: 'MSP / MSSP',
       links: [
         {
-          text: 'Blog List',
+          text: 'MSP Services',
           href: getBlogPermalink(),
         },
         {
-          text: 'Article',
+          text: 'MSSP Services',
           href: getPermalink('get-started-website-with-astro-tailwind-css', 'post'),
-        },
-        {
-          text: 'Article (with MDX)',
-          href: getPermalink('markdown-elements-demo-post', 'post'),
-        },
-        {
-          text: 'Category Page',
-          href: getPermalink('tutorials', 'category'),
-        },
-        {
-          text: 'Tag Page',
-          href: getPermalink('astro', 'tag'),
         },
       ],
     },
     {
-      text: 'Widgets',
+      text: 'Websites',
       href: '#',
     },
   ],
