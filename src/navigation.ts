@@ -15,6 +15,14 @@ export const headerData = {
       href: getPermalink('/contact'),
     },
     {
+      text: 'Websites',
+      href: '#',
+    },
+    {
+      text: 'App Development',
+      href: '#',
+    },
+    {
       text: 'MSP / MSSP',
       links: [
         {
@@ -26,10 +34,6 @@ export const headerData = {
           href: getPermalink('get-started-website-with-astro-tailwind-css', 'post'),
         },
       ],
-    },
-    {
-      text: 'Websites',
-      href: '#',
     },
   ],
   actions: [{ text: 'Download', href: 'https://github.com', target: '_blank' }],
